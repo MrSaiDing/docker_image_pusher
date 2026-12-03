@@ -7,3 +7,4 @@ tailscale/tailscale:latest
 gdy666/lucky:v3_wanji
 jxxghp/moviepilot-v3:latest
 cs920/happy-capy:latest
+songloft/songloft:latest
